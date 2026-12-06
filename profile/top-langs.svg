@@ -148,7 +148,7 @@
           data-testid="lang-progress"
           x="75.69"
           y="0"
-          width="60.24"
+          width="60.23"
           height="8"
           fill="#e34c26"
         />
@@ -156,9 +156,9 @@
         <rect
           mask="url(#rect-mask)"
           data-testid="lang-progress"
-          x="135.93"
+          x="135.92"
           y="0"
-          width="52.32"
+          width="52.33"
           height="8"
           fill="#b845fc"
         />
